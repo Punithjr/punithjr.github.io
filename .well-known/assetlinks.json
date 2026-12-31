@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.punithjr.zkmapstudio",
+      "sha256_cert_fingerprints": [
+        "01:D1:C3:0A:F2:43:DB:45:2C:E9:49:C8:6A:15:B0:FD:C9:7A:2B:CA:55:29:CD:41:29:9E:0A:42:05:0A:FD:72"
+      ]
+    }
+  }
+]
